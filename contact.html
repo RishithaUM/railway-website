@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us – Indian Railways</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <h1 data-i18n="title">Indian Railways</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+        <li><a href="search.html" data-i18n="nav_search">Train Search</a></li>
+        <li><a href="schedule.html" data-i18n="nav_schedule">Train Schedule</a></li>
+        <li><a href="booking.html" data-i18n="nav_booking">Booking</a></li>
+        <li><a href="contact.html" class="active" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="lang-toggle">
+      <button id="langBtn">हिंदी</button>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="hero">
+    <h2 data-i18n="contact_heading">Contact & Support</h2>
+    <p data-i18n="contact_subheading">Need help? We’re here to assist you 24/7.</p>
+  </section>
+
+  <section>
+    <div class="card">
+      <h3 data-i18n="helpline_title">📞 Railway Helplines</h3>
+      <ul>
+        <li data-i18n="helpline_1">Railway General Enquiry: <strong>139</strong></li>
+        <li data-i18n="helpline_2">IRCTC Customer Care: <strong>1800-110-139</strong></li>
+        <li data-i18n="helpline_3">Email: <strong>care@irctc.co.in</strong></li>
+        <li data-i18n="helpline_4">RailMadad (Complaints/Assistance): <a href="https://railmadad.indianrailways.gov.in" target="_blank">railmadad.indianrailways.gov.in</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="form_title">✉️ Contact Form</h3>
+      <form id="contactForm">
+        <label for="name" data-i18n="label_name">Full Name:</label><br />
+        <input type="text" id="name" name="name" required /><br /><br />
+
+        <label for="email" data-i18n="label_email">Email Address:</label><br />
+        <input type="email" id="email" name="email" required /><br /><br />
+
+        <label for="message" data-i18n="label_message">Your Message:</label><br />
+        <textarea id="message" name="message" rows="4" required></textarea><br /><br />
+
+        <button type="submit" data-i18n="btn_submit">Submit</button>
+      </form>
+      <p id="formStatus" style="margin-top: 10px;"></p>
+    </div>
+
+    <div class="message" style="margin-top: 2rem;" data-i18n="footer_message">
+      Please help Indian Railways and the Government of India in moving towards a <strong>digitized and cashless economy</strong>. Eradicate black money.
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 <span data-i18n="footer_railways">Indian Railways</span> | <span data-i18n="footer_system">Reservation System</span></p>
+    <p id="timestamp"></p>
+  </footer>
+
+  <!-- Multilingual Script -->
+  <script>
+    const translations = {
+      en: {
+        title: "Indian Railways",
+        nav_home: "Home",
+        nav_search: "Train Search",
+        nav_schedule: "Train Schedule",
+        nav_booking: "Booking",
+        nav_contact: "Contact",
+        contact_heading: "Contact & Support",
+        contact_subheading: "Need help? We’re here to assist you 24/7.",
+        helpline_title: "📞 Railway Helplines",
+        helpline_1: "Railway General Enquiry: <strong>139</strong>",
+        helpline_2: "IRCTC Customer Care: <strong>1800-110-139</strong>",
+        helpline_3: "Email: <strong>care@irctc.co.in</strong>",
+        helpline_4: "RailMadad (Complaints/Assistance): <a href='https://railmadad.indianrailways.gov.in' target='_blank'>railmadad.indianrailways.gov.in</a>",
+        form_title: "✉️ Contact Form",
+        label_name: "Full Name:",
+        label_email: "Email Address:",
+        label_message: "Your Message:",
+        btn_submit: "Submit",
+        footer_message: "Please help Indian Railways and the Government of India in moving towards a <strong>digitized and cashless economy</strong>. Eradicate black money.",
+        footer_railways: "Indian Railways",
+        footer_system: "Reservation System"
+      },
+      hi: {
+        title: "भारतीय रेलवे",
+        nav_home: "मुखपृष्ठ",
+        nav_search: "ट्रेन खोजें",
+        nav_schedule: "ट्रेन समय सारणी",
+        nav_booking: "बुकिंग",
+        nav_contact: "संपर्क करें",
+        contact_heading: "संपर्क और सहायता",
+        contact_subheading: "जरूरत है मदद की? हम 24/7 सहायता के लिए तैयार हैं।",
+        helpline_title: "📞 रेलवे हेल्पलाइन",
+        helpline_1: "रेलवे सामान्य पूछताछ: <strong>139</strong>",
+        helpline_2: "IRCTC ग्राहक सेवा: <strong>1800-110-139</strong>",
+        helpline_3: "ईमेल: <strong>care@irctc.co.in</strong>",
+        helpline_4: "रेलमदद (शिकायत/सहायता): <a href='https://railmadad.indianrailways.gov.in' target='_blank'>railmadad.indianrailways.gov.in</a>",
+        form_title: "✉️ संपर्क फ़ॉर्म",
+        label_name: "पूरा नाम:",
+        label_email: "ईमेल पता:",
+        label_message: "आपका संदेश:",
+        btn_submit: "प्रस्तुत करें",
+        footer_message: "कृपया भारतीय रेलवे और भारत सरकार की डिजिटल और कैशलेस अर्थव्यवस्था की ओर बढ़ने में मदद करें। काले धन का उन्मूलन करें।",
+        footer_railways: "भारतीय रेलवे",
+        footer_system: "आरक्षण प्रणाली"
+      }
+    };
+
+    let currentLang = 'en';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.innerHTML = translations[lang][key];
+        }
+      });
+      document.getElementById("langBtn").textContent = lang === 'en' ? 'हिंदी' : 'English';
+    }
+
+    document.getElementById("langBtn").addEventListener("click", () => {
+      const newLang = currentLang === 'en' ? 'hi' : 'en';
+      setLanguage(newLang);
+    });
+
+    // Initialize
+    setLanguage(currentLang);
+  </script>
+
+  <!-- Contact Form Submission Handler -->
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const message = document.getElementById("message").value;
+
+      const userMessage = {
+        name,
+        email,
+        message,
+        submittedAt: new Date().toISOString()
+      };
+
+      const storedMessages = JSON.parse(localStorage.getItem("contactMessages") || "[]");
+      storedMessages.push(userMessage);
+      localStorage.setItem("contactMessages", JSON.stringify(storedMessages));
+
+      document.getElementById("formStatus").innerText = "✅ Message submitted successfully!";
+      document.getElementById("contactForm").reset();
+    });
+  </script>
+
+  <!-- Timestamp -->
+  <script>
+    const ts = document.getElementById("timestamp");
+    const now = new Date();
+    ts.textContent = `${now.toLocaleDateString()} [${now.toLocaleTimeString()} IST]`;
+  </script>
+
+</body>
+</html>
